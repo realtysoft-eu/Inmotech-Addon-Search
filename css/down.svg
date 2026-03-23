@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 16" width="32" height="16">
+	<title>icons8-down-arrow-32</title>
+	<defs>
+		<image  width="32" height="16" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAQCAMAAABA3o1rAAAAAXNSR0IB2cksfwAAAQtQTFRFMjIyMjIyAAAAMzMzMzMzMjIyMzMzMTExMzMzMzMzMjIyMzMzNDQ0MzMzMjIyMTExMzMzNDQ0MjIyMjIyMTExNDQ0MzMzMzMzMzMzMTExMzMzMzMzMjIyMjIyMTExNDQ0MzMzMjIyMzMzMjIyNDQ0Ly8vMjIyMzMzMzMzMTExMzMzMzMzMzMzAAAAMjIyMzMzNDQ0NTU1MjIyAAAAMzMzMjIyLy8vLi4uMzMzMzMzPz8/MjIyMzMzMzMzLS0tMjIyMjIyVVVVMzMzMjIyMzMzMzMzMzMzMzMzJCQkMzMzMjIyMzMzODg4Li4uMzMzMjIyPz8/KioqMzMzMzMzNjY2MzMzMjIyMzMzMjIyhbU3AAAAAFl0Uk5T00wA0kDtVE3uRj1fWO9CNOpiW+w5MW5nNinlcmvoLifkiHfnLCDdgOEkHtuUAY3fIhiYApHYGxbRpASd1hkRyacDoM4UD8ayBwWryxILvbUIBq/CDgq6ubA/Ndm1AAAAs0lEQVR4nH3KVRLCUBBE0UdjwQPB3d3d3TU4+18JBRQWEuara+4hRIQ/JxITiVQm3OWUgkBJqYS6WqMFAXS0nr8bGCNuACbazNctjBUPAJvd8dudLjeeAB6vj9v9gSDeAKEwR0SiMXwCxBPJ1Dun0pksvgFyJF949WKpDC5ApVqrP1ah0WzhF6Dd6d5Frz8Ygg9gNJ5Mgdl8sQQ/wGq9Ybe7/QFCAMfT+Xw6QhiAvVzY788Vi9IVicE6K3oAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

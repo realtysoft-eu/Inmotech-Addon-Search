@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+	<title>search_icon</title>
+	<defs>
+		<image  width="42" height="42" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAMAAADyHTlpAAAAAXNSR0IB2cksfwAAAOpQTFRF////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////xNtr3QAAAE50Uk5TABFcob7V61tNufP/uDvAOgOQErr6wnk9IwskPHjB+NP8oyEg0tk1MtcVE72RBgUU2L/9M06kohCg7Azu1N0+ynqeYR+0NsQBB/UwxbVMq7tMswAAAaJJREFUeJzNlGljwUAQhkclIRRB0ES1KNqih7MtRempx///O53dbg7JDj52Pr0z72PtTnYHwBeRg6iiapqqRGMR2BZxPZF0I3EYJ8FUOhmIdEYKGtkgyCJrhMlcnltmoVg6siy7fFw54YV8LkSesnq1VvdKZ1GT1RoB1uBrNlub1fMLvu7mHvg+05fB/2p3WL3rL2U4eRU+wTVn/X1gXWqG1mRxc4tWz8vjmPZbMhJg0Edz6KY6ZiM5CTBGU3eSO/yaZp1C69jfhHMfYvi7CkUCFNCOCX2PukijRbSjQiuoSzRaRlsRWkVt06iNtir0A2qLRi20NaE11JPt6FTox90bmAnNjjWnUXashdCsWU80ypq1FPoAdYFGK2ivhI7s/LDVZydj16VGoTU0X9xsyJ7Vq5wcVNH0DYQeebXb7Gq/vXuFvwfzESb5g1l/+kvdbc9ws2bo9OMOsrkGHxkj/8gYm844CrC6M4jmtjXxBpGMNbqS6bYGKQupXpD8wrPLWRj6R3H/+4f3k2DZgO+o2nS2WK7c706xsvg/7F4o7E8yFuAXJDIqQfv5Fe0AAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="2" y="2"/>
+</svg>
